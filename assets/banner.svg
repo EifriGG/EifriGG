@@ -80,7 +80,7 @@
         font-family="Consolas, 'Courier New', monospace"
         font-size="14" font-weight="600"
         fill="#787c99">
-    EifriGG@kali: ~ — zsh
+    EifriGG@root: ~ — zsh
   </text>
 
   <text x="1084" y="26" text-anchor="end"
@@ -119,12 +119,12 @@
      font-size="16">
 
     <text x="0" y="0" font-weight="700" fill="#22c55e">
-      EifriGG@kali
+      EifriGG@root
     </text>
     <text x="106" y="0" fill="#565f89">:</text>
     <text x="116" y="0" font-weight="700" fill="#22d3ee">~</text>
     <text x="127" y="0" fill="#565f89">$</text>
-    <text x="144" y="0" fill="#e6edf3">./motd --banner</text>
+    <text x="144" y="0" fill="#e6edf3">whoami</text>
   </g>
 
   <!-- ASCII Art: EIFRIGG -->
@@ -158,13 +158,13 @@
           font-weight="800" fill="#e2e8f0"
           stroke="#e2e8f0" stroke-width="0.35"
           style="paint-order: stroke fill;">
-      Computer Engineer | Full-Stack Systems | Applied AI | Open-Source First
+      Engineer | Just learning stuff | Open-Source First
     </text>
 
     <!-- Terminal Command -->
     <text x="0" y="30" font-size="15"
           font-weight="700" fill="#22c55e">
-      EifriGG@kali:~$
+      EifriGG@root:~$
     </text>
 
     <text x="145" y="30" font-size="15"
@@ -174,7 +174,7 @@
 
     <text x="189" y="30" font-size="15"
           font-weight="600" fill="#e6edf3">
-      "Reality is an illusion, perception is everything."
+      "Trust your intelligence, go to sleep."
     </text>
 
     <!-- Blinking Cursor -->
