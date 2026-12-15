@@ -124,7 +124,7 @@
     <text x="106" y="0" fill="#565f89">:</text>
     <text x="116" y="0" font-weight="700" fill="#22d3ee">~</text>
     <text x="127" y="0" fill="#565f89">$</text>
-    <text x="144" y="0" fill="#e6edf3">whoami</text>
+    <text x="144" y="0" fill="#e6edf3">./motd --banner </text>
   </g>
 
   <!-- ASCII Art: EIFRIGG -->
